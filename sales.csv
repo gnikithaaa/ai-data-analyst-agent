@@ -1,0 +1,501 @@
+date,product,city,quantity,price
+2026-02-08,Laptop,hyderabad,,55000
+2026-04-02,Monitor,Hyderabad,10,9000
+2026-05-20,Laptop,Hyderabad,4,55000
+2026-04-19,Laptop,BANGALORE ,4,55000
+2026-03-09,Keyboard,Hyderabad,7,1200
+2026-01-13,Monitor,bangalore,2,9000
+2026-03-26,Laptop,chennai,10,55000
+2026-01-18,Laptop,Pune,7,55000
+2026-01-22,Keyboard,Chennai,2,1200
+2026-01-13,Monitor,Chennai,4,9000
+2026-03-12,Keyboard,pune,3,1200
+2026-06-06,Monitor,Chennai,10,9000
+2026-03-21,Monitor,BANGALORE ,7,9000
+2026-01-26,Monitor,Chennai,4,9000
+2026-02-19,Keyboard,pune,2,1200
+2026-06-15,Keyboard,BANGALORE ,7,1200
+2026-06-18,Monitor,Chennai,4,9000
+2026-02-05,Keyboard,PUNE ,6,1200
+2026-02-21,Mouse,Hyderabad,2,500
+2026-04-20,Monitor,Pune,7,9000
+2026-06-18,Mouse,Chennai,2,500
+2026-04-06,Keyboard,Chennai,5,1200
+2026-02-17,Mouse,hyderabad,9,500
+2026-03-25,Laptop,Chennai,3,55000
+2026-01-04,Monitor,hyderabad,8,9000
+2026-01-08,Keyboard,Chennai,,1200
+2026-05-25,Laptop,HYDERABAD ,2,55000
+2026-02-09,Monitor,BANGALORE ,9,9000
+2026-04-22,Mouse,Bangalore,5,500
+2026-02-08,Keyboard,PUNE ,2,1200
+2026-05-08,Laptop,Chennai,10,55000
+2026-02-03,Monitor,Hyderabad,1,9000
+2026-02-09,Laptop,Chennai,9,55000
+2026-05-16,Mouse,Bangalore,10,500
+2026-01-04,Monitor,PUNE ,4,9000
+2026-04-28,Mouse,CHENNAI ,7,500
+2026-06-11,Laptop,Hyderabad,7,55000
+2026-05-15,Laptop,Bangalore,4,55000
+2026-04-08,Monitor,Pune,5,9000
+2026-06-18,Laptop,Pune,1,55000
+2026-04-16,Laptop,Hyderabad,3,55000
+2026-02-13,Mouse,BANGALORE ,1,500
+2026-03-14,Laptop,pune,8,55000
+2026-02-02,Mouse,Bangalore,5,500
+2026-05-16,Laptop,Chennai,1,55000
+2026-01-20,Monitor,Hyderabad,3,9000
+2026-05-08,Laptop,BANGALORE ,2,55000
+2026-05-17,Laptop,HYDERABAD ,10,55000
+2026-02-09,Keyboard,Chennai,6,1200
+2026-03-25,Mouse,bangalore,8,500
+2026-05-19,Laptop,HYDERABAD ,,55000
+2026-03-05,Laptop,Hyderabad,9,55000
+2026-03-06,Keyboard,Hyderabad,6,1200
+2026-03-22,Mouse,Chennai,9,500
+2026-01-24,Laptop,bangalore,2,55000
+2026-02-23,Monitor,chennai,10,9000
+2026-04-09,Keyboard,bangalore,9,1200
+2026-01-01,Laptop,HYDERABAD ,5,55000
+2026-06-15,Keyboard,bangalore,3,1200
+2026-06-05,Mouse,Hyderabad,2,500
+2026-02-02,Laptop,Chennai,7,55000
+2026-02-22,Keyboard,Chennai,6,1200
+2026-04-20,Monitor,hyderabad,9,9000
+2026-04-01,Monitor,Bangalore,3,9000
+2026-03-06,Monitor,CHENNAI ,4,9000
+2026-02-07,Laptop,Pune,8,55000
+2026-02-01,Mouse,chennai,4,500
+2026-01-25,Monitor,pune,5,9000
+2026-03-01,Keyboard,CHENNAI ,9,1200
+2026-03-02,Laptop,Chennai,10,55000
+2026-04-20,Laptop,pune,6,55000
+2026-01-23,Laptop,Pune,5,55000
+2026-04-03,Mouse,Hyderabad,6,500
+2026-05-10,Keyboard,Chennai,5,1200
+2026-05-05,Mouse,CHENNAI ,5,500
+2026-06-24,Monitor,PUNE ,,9000
+2026-01-10,Monitor,CHENNAI ,9,9000
+2026-05-21,Keyboard,BANGALORE ,10,1200
+2026-06-07,Keyboard,PUNE ,8,1200
+2026-05-22,Mouse,Bangalore,5,500
+2026-02-26,Keyboard,Hyderabad,5,1200
+2026-02-16,Monitor,Bangalore,1,9000
+2026-02-23,Laptop,PUNE ,10,55000
+2026-02-21,Mouse,PUNE ,4,500
+2026-02-26,Laptop,HYDERABAD ,4,55000
+2026-04-05,Mouse,Hyderabad,2,500
+2026-06-17,Mouse,CHENNAI ,10,500
+2026-04-09,Mouse,Pune,8,500
+2026-03-15,Monitor,CHENNAI ,4,9000
+2026-03-11,Laptop,Chennai,5,55000
+2026-04-23,Laptop,Bangalore,4,55000
+2026-04-11,Monitor,Bangalore,7,9000
+2026-04-13,Mouse,Pune,4,500
+2026-03-10,Laptop,PUNE ,1,55000
+2026-02-09,Mouse,Pune,8,500
+2026-03-22,Mouse,Pune,7,500
+2026-05-18,Mouse,BANGALORE ,3,500
+2026-06-14,Laptop,Pune,2,55000
+2026-03-13,Monitor,Pune,1,9000
+2026-03-25,Keyboard,BANGALORE ,6,1200
+2026-03-27,Mouse,CHENNAI ,,500
+2026-01-12,Laptop,Pune,9,55000
+2026-02-07,Monitor,Hyderabad,1,9000
+2026-04-22,Laptop,Bangalore,3,55000
+2026-03-06,Laptop,BANGALORE ,5,55000
+2026-05-01,Laptop,bangalore,2,55000
+2026-01-19,Keyboard,PUNE ,4,1200
+2026-01-26,Monitor,hyderabad,10,9000
+2026-01-17,Laptop,CHENNAI ,6,55000
+2026-01-14,Keyboard,HYDERABAD ,8,1200
+2026-02-24,Keyboard,Pune,7,1200
+2026-06-19,Keyboard,PUNE ,7,1200
+2026-03-15,Keyboard,Chennai,2,1200
+2026-01-16,Monitor,PUNE ,6,9000
+2026-03-26,Keyboard,BANGALORE ,4,1200
+2026-06-09,Keyboard,chennai,10,1200
+2026-06-14,Laptop,Bangalore,4,55000
+2026-04-26,Mouse,BANGALORE ,8,500
+2026-04-23,Laptop,hyderabad,4,55000
+2026-05-17,Monitor,chennai,8,9000
+2026-06-15,Keyboard,pune,6,1200
+2026-01-24,Keyboard,chennai,4,1200
+2026-06-06,Monitor,Chennai,9,9000
+2026-06-19,Monitor,BANGALORE ,5,9000
+2026-02-12,Keyboard,Hyderabad,5,1200
+2026-06-18,Monitor,Chennai,,9000
+2026-05-10,Monitor,Chennai,1,9000
+2026-05-10,Monitor,Pune,1,9000
+2026-02-02,Mouse,PUNE ,6,500
+2026-04-16,Keyboard,Pune,2,1200
+2026-05-10,Laptop,Hyderabad,3,55000
+2026-04-20,Laptop,Bangalore,9,55000
+2026-03-28,Monitor,PUNE ,8,9000
+2026-06-04,Mouse,Chennai,10,500
+2026-02-08,Monitor,bangalore,2,9000
+2026-04-15,Monitor,Hyderabad,1,9000
+2026-03-23,Mouse,Chennai,4,500
+2026-03-26,Keyboard,Pune,4,1200
+2026-02-21,Monitor,Pune,9,9000
+2026-01-06,Monitor,Chennai,2,9000
+2026-04-23,Keyboard,CHENNAI ,2,1200
+2026-05-16,Keyboard,pune,9,1200
+2026-06-11,Mouse,Hyderabad,7,500
+2026-06-27,Keyboard,Hyderabad,4,1200
+2026-04-17,Laptop,Chennai,3,55000
+2026-04-21,Mouse,Chennai,10,500
+2026-04-11,Mouse,HYDERABAD ,6,500
+2026-04-23,Keyboard,Hyderabad,6,1200
+2026-01-15,Mouse,CHENNAI ,9,500
+2026-01-25,Laptop,chennai,6,55000
+2026-04-02,Mouse,HYDERABAD ,,500
+2026-01-07,Monitor,CHENNAI ,8,9000
+2026-06-16,Keyboard,bangalore,8,1200
+2026-03-18,Laptop,Hyderabad,3,55000
+2026-01-15,Laptop,Pune,4,55000
+2026-05-23,Laptop,BANGALORE ,5,55000
+2026-02-15,Keyboard,PUNE ,8,1200
+2026-05-24,Monitor,Pune,10,9000
+2026-03-26,Monitor,hyderabad,7,9000
+2026-05-19,Keyboard,hyderabad,5,1200
+2026-04-12,Mouse,BANGALORE ,9,500
+2026-02-23,Keyboard,PUNE ,6,1200
+2026-01-11,Monitor,Pune,7,9000
+2026-04-02,Mouse,PUNE ,3,500
+2026-01-17,Monitor,Chennai,8,9000
+2026-06-05,Mouse,Hyderabad,7,500
+2026-05-23,Laptop,pune,6,55000
+2026-04-11,Mouse,hyderabad,9,500
+2026-06-22,Mouse,Hyderabad,4,500
+2026-01-25,Keyboard,Bangalore,7,1200
+2026-01-02,Laptop,Pune,5,55000
+2026-03-14,Keyboard,hyderabad,6,1200
+2026-06-26,Monitor,BANGALORE ,10,9000
+2026-05-28,Monitor,Bangalore,2,9000
+2026-02-08,Mouse,BANGALORE ,10,500
+2026-03-22,Mouse,CHENNAI ,,500
+2026-02-03,Laptop,pune,9,55000
+2026-06-09,Mouse,chennai,7,500
+2026-04-04,Mouse,Chennai,7,500
+2026-03-23,Monitor,pune,10,9000
+2026-01-19,Keyboard,HYDERABAD ,5,1200
+2026-05-26,Laptop,pune,4,55000
+2026-03-22,Keyboard,Bangalore,10,1200
+2026-04-02,Monitor,Hyderabad,5,9000
+2026-03-24,Keyboard,Bangalore,5,1200
+2026-05-12,Mouse,Bangalore,3,500
+2026-03-24,Keyboard,bangalore,8,1200
+2026-02-25,Keyboard,HYDERABAD ,2,1200
+2026-04-01,Monitor,pune,2,9000
+2026-06-24,Keyboard,HYDERABAD ,6,1200
+2026-06-08,Keyboard,pune,2,1200
+2026-02-21,Mouse,hyderabad,10,500
+2026-01-05,Laptop,pune,7,55000
+2026-01-04,Laptop,hyderabad,8,55000
+2026-03-22,Monitor,BANGALORE ,8,9000
+2026-04-20,Mouse,BANGALORE ,2,500
+2026-02-15,Mouse,Chennai,6,500
+2026-06-12,Mouse,bangalore,2,500
+2026-02-04,Keyboard,HYDERABAD ,5,1200
+2026-01-02,Mouse,Hyderabad,10,500
+2026-05-07,Keyboard,Bangalore,,1200
+2026-03-25,Laptop,Bangalore,4,55000
+2026-02-18,Monitor,hyderabad,3,9000
+2026-02-01,Keyboard,Bangalore,1,1200
+2026-02-09,Keyboard,bangalore,1,1200
+2026-01-24,Laptop,BANGALORE ,9,55000
+2026-05-19,Laptop,PUNE ,6,55000
+2026-01-24,Laptop,Pune,10,55000
+2026-04-28,Keyboard,Pune,1,1200
+2026-06-15,Mouse,Pune,8,500
+2026-02-03,Laptop,hyderabad,10,55000
+2026-05-17,Monitor,chennai,7,9000
+2026-06-04,Keyboard,PUNE ,2,1200
+2026-04-11,Monitor,PUNE ,4,9000
+2026-03-14,Mouse,PUNE ,2,500
+2026-06-16,Keyboard,chennai,3,1200
+2026-04-04,Laptop,Hyderabad,2,55000
+2026-05-18,Keyboard,Bangalore,10,1200
+2026-06-25,Keyboard,HYDERABAD ,6,1200
+2026-03-12,Mouse,hyderabad,10,500
+2026-02-28,Laptop,Bangalore,8,55000
+2026-03-19,Laptop,chennai,2,55000
+2026-06-27,Monitor,Pune,10,9000
+2026-06-25,Keyboard,Hyderabad,5,1200
+2026-02-28,Keyboard,chennai,1,1200
+2026-02-24,Monitor,Pune,,9000
+2026-04-15,Laptop,Hyderabad,7,55000
+2026-06-11,Keyboard,bangalore,5,1200
+2026-05-02,Laptop,Hyderabad,3,55000
+2026-04-20,Laptop,CHENNAI ,7,55000
+2026-05-04,Mouse,pune,4,500
+2026-06-22,Keyboard,Pune,5,1200
+2026-04-20,Mouse,Chennai,4,500
+2026-02-25,Laptop,Hyderabad,5,55000
+2026-01-01,Monitor,chennai,6,9000
+2026-04-18,Mouse,Pune,3,500
+2026-06-02,Monitor,Chennai,7,9000
+2026-03-19,Mouse,HYDERABAD ,2,500
+2026-01-13,Mouse,PUNE ,5,500
+2026-04-27,Laptop,Chennai,10,55000
+2026-02-14,Keyboard,HYDERABAD ,2,1200
+2026-06-11,Mouse,HYDERABAD ,5,500
+2026-05-21,Monitor,Chennai,2,9000
+2026-06-27,Laptop,bangalore,6,55000
+2026-03-07,Monitor,Bangalore,3,9000
+2026-06-16,Monitor,Bangalore,3,9000
+2026-02-15,Mouse,pune,6,500
+2026-03-19,Laptop,PUNE ,5,55000
+2026-04-15,Laptop,Chennai,5,55000
+2026-01-21,Laptop,hyderabad,5,55000
+2026-05-18,Laptop,PUNE ,,55000
+2026-05-16,Laptop,Pune,6,55000
+2026-03-23,Monitor,HYDERABAD ,2,9000
+2026-06-15,Laptop,Bangalore,4,55000
+2026-03-13,Mouse,bangalore,6,500
+2026-01-11,Mouse,Chennai,6,500
+2026-06-28,Laptop,pune,5,55000
+2026-06-05,Monitor,Chennai,10,9000
+2026-05-23,Keyboard,CHENNAI ,3,1200
+2026-02-22,Laptop,CHENNAI ,6,55000
+2026-03-10,Laptop,pune,1,55000
+2026-02-08,Monitor,bangalore,8,9000
+2026-01-17,Monitor,Bangalore,5,9000
+2026-04-05,Laptop,Chennai,10,55000
+2026-01-14,Monitor,Bangalore,8,9000
+2026-03-25,Keyboard,BANGALORE ,10,1200
+2026-04-27,Mouse,Bangalore,5,500
+2026-03-25,Monitor,CHENNAI ,8,9000
+2026-05-05,Mouse,Pune,4,500
+2026-05-04,Keyboard,HYDERABAD ,6,1200
+2026-03-15,Laptop,Chennai,3,55000
+2026-04-12,Monitor,Pune,4,9000
+2026-05-12,Laptop,Pune,7,55000
+2026-02-01,Monitor,Pune,6,9000
+2026-02-02,Keyboard,hyderabad,3,1200
+2026-06-16,Keyboard,Pune,,1200
+2026-03-07,Mouse,Hyderabad,1,500
+2026-02-10,Monitor,Pune,5,9000
+2026-06-26,Laptop,Hyderabad,7,55000
+2026-05-18,Mouse,Hyderabad,8,500
+2026-04-01,Laptop,Bangalore,5,55000
+2026-06-22,Keyboard,BANGALORE ,3,1200
+2026-05-17,Laptop,Chennai,9,55000
+2026-06-13,Laptop,PUNE ,1,55000
+2026-01-12,Keyboard,Chennai,6,1200
+2026-01-12,Monitor,hyderabad,3,9000
+2026-06-06,Keyboard,BANGALORE ,8,1200
+2026-03-07,Monitor,HYDERABAD ,1,9000
+2026-03-17,Laptop,Bangalore,6,55000
+2026-06-07,Mouse,pune,1,500
+2026-03-04,Keyboard,Chennai,6,1200
+2026-04-11,Keyboard,PUNE ,8,1200
+2026-05-09,Monitor,PUNE ,6,9000
+2026-05-27,Laptop,Pune,7,55000
+2026-01-11,Monitor,chennai,2,9000
+2026-06-14,Keyboard,CHENNAI ,10,1200
+2026-01-24,Monitor,pune,8,9000
+2026-01-22,Keyboard,pune,1,1200
+2026-02-28,Mouse,Chennai,1,500
+2026-02-25,Mouse,Hyderabad,2,500
+2026-05-02,Keyboard,CHENNAI ,,1200
+2026-04-25,Monitor,pune,6,9000
+2026-03-21,Laptop,bangalore,7,55000
+2026-06-06,Keyboard,Bangalore,1,1200
+2026-03-23,Mouse,Pune,5,500
+2026-02-04,Mouse,bangalore,8,500
+2026-06-15,Monitor,HYDERABAD ,3,9000
+2026-05-18,Laptop,chennai,2,55000
+2026-03-17,Keyboard,Chennai,3,1200
+2026-02-26,Monitor,Hyderabad,3,9000
+2026-05-12,Mouse,hyderabad,9,500
+2026-03-13,Mouse,Bangalore,2,500
+2026-01-05,Mouse,PUNE ,10,500
+2026-06-17,Keyboard,HYDERABAD ,8,1200
+2026-04-17,Keyboard,Bangalore,3,1200
+2026-02-06,Laptop,Hyderabad,5,55000
+2026-03-28,Keyboard,bangalore,9,1200
+2026-03-05,Laptop,Chennai,9,55000
+2026-05-05,Keyboard,Hyderabad,10,1200
+2026-01-02,Monitor,Chennai,1,9000
+2026-06-01,Keyboard,BANGALORE ,10,1200
+2026-02-26,Mouse,chennai,8,500
+2026-06-02,Mouse,CHENNAI ,2,500
+2026-04-07,Monitor,PUNE ,8,9000
+2026-06-28,Keyboard,bangalore,6,1200
+2026-03-17,Keyboard,Pune,,1200
+2026-01-09,Laptop,Chennai,8,55000
+2026-01-10,Mouse,Bangalore,2,500
+2026-03-19,Mouse,Pune,3,500
+2026-05-15,Keyboard,Bangalore,8,1200
+2026-01-13,Mouse,CHENNAI ,1,500
+2026-03-02,Mouse,Bangalore,10,500
+2026-06-22,Laptop,CHENNAI ,10,55000
+2026-04-05,Mouse,Chennai,2,500
+2026-01-13,Keyboard,CHENNAI ,6,1200
+2026-03-03,Laptop,bangalore,9,55000
+2026-06-20,Mouse,pune,10,500
+2026-03-26,Laptop,Bangalore,7,55000
+2026-05-17,Keyboard,Chennai,4,1200
+2026-02-23,Mouse,Hyderabad,1,500
+2026-05-17,Keyboard,PUNE ,3,1200
+2026-04-20,Monitor,chennai,3,9000
+2026-03-16,Keyboard,CHENNAI ,10,1200
+2026-04-19,Laptop,chennai,2,55000
+2026-06-26,Keyboard,HYDERABAD ,5,1200
+2026-05-21,Monitor,HYDERABAD ,3,9000
+2026-05-23,Mouse,Bangalore,1,500
+2026-03-14,Laptop,Bangalore,8,55000
+2026-05-25,Monitor,Pune,7,9000
+2026-02-18,Mouse,Hyderabad,9,500
+2026-03-06,Keyboard,PUNE ,,1200
+2026-05-16,Mouse,chennai,5,500
+2026-03-08,Monitor,bangalore,9,9000
+2026-03-16,Keyboard,Chennai,8,1200
+2026-05-22,Keyboard,chennai,2,1200
+2026-03-02,Mouse,pune,3,500
+2026-06-09,Keyboard,hyderabad,8,1200
+2026-03-18,Mouse,Bangalore,9,500
+2026-06-19,Keyboard,Bangalore,10,1200
+2026-02-21,Monitor,Bangalore,9,9000
+2026-03-23,Monitor,Hyderabad,7,9000
+2026-05-06,Mouse,Hyderabad,1,500
+2026-03-11,Mouse,PUNE ,4,500
+2026-02-18,Keyboard,Hyderabad,10,1200
+2026-01-27,Laptop,BANGALORE ,3,55000
+2026-01-01,Mouse,Pune,5,500
+2026-04-21,Keyboard,hyderabad,5,1200
+2026-02-26,Mouse,BANGALORE ,5,500
+2026-06-09,Laptop,Chennai,8,55000
+2026-05-22,Monitor,hyderabad,5,9000
+2026-05-11,Monitor,BANGALORE ,7,9000
+2026-02-16,Laptop,Pune,3,55000
+2026-04-08,Keyboard,Bangalore,5,1200
+2026-05-24,Mouse,chennai,5,500
+2026-01-22,Laptop,chennai,4,55000
+2026-02-13,Laptop,pune,,55000
+2026-05-08,Keyboard,hyderabad,6,1200
+2026-04-24,Monitor,BANGALORE ,3,9000
+2026-06-27,Keyboard,PUNE ,9,1200
+2026-04-17,Monitor,Bangalore,9,9000
+2026-05-17,Keyboard,Hyderabad,1,1200
+2026-05-15,Monitor,Bangalore,6,9000
+2026-05-15,Laptop,BANGALORE ,2,55000
+2026-04-15,Laptop,Pune,9,55000
+2026-04-09,Laptop,pune,1,55000
+2026-04-12,Laptop,Bangalore,1,55000
+2026-01-10,Laptop,Hyderabad,8,55000
+2026-03-13,Mouse,Bangalore,7,500
+2026-06-22,Mouse,PUNE ,2,500
+2026-05-13,Monitor,Chennai,3,9000
+2026-03-15,Monitor,Bangalore,1,9000
+2026-04-12,Mouse,Pune,4,500
+2026-01-26,Monitor,Chennai,2,9000
+2026-01-04,Mouse,Hyderabad,4,500
+2026-06-02,Laptop,Pune,4,55000
+2026-02-25,Mouse,Pune,9,500
+2026-06-19,Laptop,bangalore,4,55000
+2026-02-22,Keyboard,Chennai,5,1200
+2026-01-18,Monitor,pune,5,9000
+2026-03-21,Monitor,PUNE ,1,9000
+2026-04-05,Mouse,CHENNAI ,,500
+2026-04-08,Keyboard,Pune,9,1200
+2026-01-18,Monitor,Chennai,8,9000
+2026-02-09,Mouse,Pune,7,500
+2026-03-03,Monitor,Chennai,8,9000
+2026-06-20,Monitor,hyderabad,7,9000
+2026-06-22,Laptop,Hyderabad,10,55000
+2026-03-01,Monitor,Pune,6,9000
+2026-02-23,Monitor,Bangalore,8,9000
+2026-03-25,Monitor,Pune,9,9000
+2026-06-12,Keyboard,PUNE ,9,1200
+2026-04-15,Keyboard,chennai,9,1200
+2026-03-11,Laptop,pune,4,55000
+2026-01-09,Mouse,Hyderabad,3,500
+2026-03-08,Mouse,Chennai,4,500
+2026-06-22,Mouse,BANGALORE ,9,500
+2026-04-06,Keyboard,CHENNAI ,8,1200
+2026-04-06,Keyboard,Bangalore,9,1200
+2026-01-14,Laptop,Hyderabad,1,55000
+2026-01-07,Monitor,Bangalore,3,9000
+2026-06-22,Mouse,Chennai,10,500
+2026-05-18,Mouse,Pune,1,500
+2026-06-09,Mouse,Hyderabad,9,500
+2026-01-04,Keyboard,HYDERABAD ,3,1200
+2026-05-09,Monitor,Bangalore,10,9000
+2026-01-12,Keyboard,CHENNAI ,,1200
+2026-03-22,Mouse,Pune,4,500
+2026-04-13,Laptop,Hyderabad,7,55000
+2026-01-16,Mouse,Hyderabad,3,500
+2026-01-08,Mouse,Chennai,9,500
+2026-01-22,Monitor,pune,1,9000
+2026-01-07,Keyboard,Hyderabad,6,1200
+2026-02-19,Monitor,Pune,5,9000
+2026-06-05,Monitor,pune,7,9000
+2026-04-08,Laptop,Chennai,2,55000
+2026-01-21,Laptop,CHENNAI ,6,55000
+2026-03-18,Keyboard,PUNE ,4,1200
+2026-06-13,Mouse,Pune,10,500
+2026-01-09,Laptop,Chennai,2,55000
+2026-03-12,Monitor,Pune,7,9000
+2026-04-12,Laptop,Hyderabad,5,55000
+2026-02-14,Keyboard,Hyderabad,2,1200
+2026-01-12,Mouse,Pune,1,500
+2026-03-14,Laptop,CHENNAI ,1,55000
+2026-05-06,Mouse,Hyderabad,10,500
+2026-03-09,Mouse,Bangalore,5,500
+2026-04-09,Mouse,Bangalore,3,500
+2026-03-09,Mouse,CHENNAI ,2,500
+2026-01-05,Monitor,Pune,8,9000
+2026-05-13,Keyboard,HYDERABAD ,6,1200
+2026-04-27,Keyboard,pune,,1200
+2026-06-07,Monitor,chennai,10,9000
+2026-03-10,Mouse,Chennai,7,500
+2026-03-27,Mouse,bangalore,7,500
+2026-02-19,Mouse,Chennai,10,500
+2026-04-26,Monitor,HYDERABAD ,4,9000
+2026-02-21,Keyboard,HYDERABAD ,8,1200
+2026-06-14,Keyboard,bangalore,3,1200
+2026-04-19,Mouse,HYDERABAD ,10,500
+2026-06-26,Mouse,Pune,6,500
+2026-02-21,Laptop,Hyderabad,6,55000
+2026-01-01,Laptop,pune,7,55000
+2026-06-17,Laptop,Chennai,9,55000
+2026-04-25,Monitor,pune,7,9000
+2026-01-10,Monitor,Chennai,8,9000
+2026-03-10,Mouse,Hyderabad,3,500
+2026-04-12,Keyboard,Pune,9,1200
+2026-03-03,Mouse,HYDERABAD ,8,500
+2026-03-21,Keyboard,Hyderabad,1,1200
+2026-02-18,Laptop,Bangalore,9,55000
+2026-02-26,Monitor,CHENNAI ,8,9000
+2026-04-01,Mouse,Bangalore,7,500
+2026-01-23,Monitor,PUNE ,7,9000
+2026-05-04,Monitor,bangalore,2,9000
+2026-04-04,Monitor,chennai,4,9000
+2026-05-13,Keyboard,pune,,1200
+2026-04-20,Mouse,hyderabad,6,500
+2026-03-04,Monitor,Chennai,3,9000
+2026-03-23,Monitor,Chennai,3,9000
+2026-02-19,Monitor,PUNE ,10,9000
+2026-06-18,Mouse,Pune,8,500
+2026-02-06,Monitor,BANGALORE ,5,9000
+2026-01-16,Keyboard,Pune,6,1200
+2026-05-21,Monitor,BANGALORE ,9,9000
+2026-06-27,Mouse,PUNE ,7,500
+2026-05-01,Mouse,Pune,2,500
+2026-02-18,Monitor,Chennai,5,9000
+2026-06-25,Keyboard,BANGALORE ,10,1200
+2026-05-27,Mouse,Hyderabad,5,500
+2026-02-14,Keyboard,HYDERABAD ,9,1200
+2026-04-09,Laptop,bangalore,1,55000
+2026-02-07,Keyboard,HYDERABAD ,2,1200
+2026-02-26,Keyboard,Pune,10,1200
+2026-03-18,Monitor,Bangalore,10,9000
+2026-03-19,Keyboard,bangalore,5,1200
+2026-01-09,Keyboard,Hyderabad,7,1200
+2026-06-11,Monitor,Bangalore,3,9000
+2026-05-21,Monitor,PUNE ,3,9000
+2026-01-21,Keyboard,PUNE ,8,1200
+2026-04-16,Laptop,pune,6,55000
